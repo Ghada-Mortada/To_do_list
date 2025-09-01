@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To Do List </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1> To Do List</h1>
+        <label for="taskInput">Enter a new mission:</label>
+        <input type="text" id="taskInput" placeholder="Add a new mission..." aria-label="حقل إدخال مهمة جديدة">
+    <br>
+    <label for="taskDate"> Add Date And Time:</label>
+    <input type="datetime-local" id="taskDate" aria-label="حقل إدخال التاريخ والوقت">
+    <label for="notifyTime">Specify the time to send the notification :</label>
+    <input type="number" id="notifyTime" placeholder="Enter the number of minutes" aria-label="حقل إدخال وقت الإشعار">
+        <button onclick="addTask()" aria-label="Add a new mission">Add a new mission</button>
+        <button onclick="startRecognition()" aria-label="Add a mission with audio">🎤</button>
+        <ul id="taskList" aria-live="polite">
+            <!-- <li>المهمه هى المذاكره</li> -->
+        </ul>
+    </div>
+    <div id="notification" class="notification"> </div>
+    <audio id="notifySound" src="audio/time-passing-sound-effect-fast-clock-108403.mp3" preload="auto"></audio>
+    <audio id="endSound" src="audio/vinyl-stop-sound-effect-241388.mp3" preload="auto"></audio>
+    <script src="main.js"></script>
+</body>
+</html>
